@@ -17,6 +17,15 @@ Roman→Tamil script.
 TPL-Bench tests whether a model can **read Tamil stories/articles and write
 correct Tamil** — from primary `A1` to advanced `C1`.
 
+**Indic Bench family** — same harness design (stdlib-only scorer/validator),
+rebuilt per language:
+
+| Bench | Language | Focus |
+|---|---|---|
+| [HPL-Bench](https://github.com/apoorvsingh090/hpl-bench) | Hindi | पठन-बोध, व्याकरण, सार/लेखन, registers |
+| [TPL-Bench](https://github.com/apoorvsingh090/tamil-bench) (this repo) | Tamil | வேற்றுமை cases, செந்தமிழ்/பேச்சு registers, Tanglish |
+| [SPL-Bench](https://github.com/apoorvsingh090/sanskrit-bench) | Sanskrit | sandhi, samasa, vibhakti, lipyantara |
+
 ## Tracks (v0.1 seed: 50 items, target: 3000)
 
 | track | what it tests | scoring |
