@@ -92,8 +92,7 @@ def prepare_gold(item):
     return {
         "gold": gold,
         "normalized_answers": frozenset(normalize_text(a) for a in answers),
-        "answer_tokens": tuple((tokenize_text(a) for a in answers)),
-        "gold_tokens": to_str(gold) and tokenize_text(gold),
+        "answer_tokens": tuple(tokenize_text(a) for a in answers),
         "answer_token_count": len(tokenize_text(gold)),
     }
 
